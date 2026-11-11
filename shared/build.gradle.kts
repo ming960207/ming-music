@@ -52,6 +52,7 @@ kotlin {
             implementation(project(":provider:audius"))
                 implementation(project(":provider:openverse"))
             implementation(project(":provider:jamendo"))
+            implementation(project(":provider:soundcloud"))
             implementation(project(":provider:bilibili"))
             implementation(project(":provider:netease"))
             implementation(project(":provider:qqmusic"))
