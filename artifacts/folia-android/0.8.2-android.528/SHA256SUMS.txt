@@ -1,0 +1,2 @@
+f8cad93096b3e097f736a21b28c9b476cd42c984344124ee641ece1c74e96151  Folia-Android-0.8.2-android.528.apk
+7accb0f5454a6e78fb51dc5fe0114b0034f1a2e5b4b9ab9b019a433da89bb4f8  Folia-Android-TV-0.8.2-android.528.apk
